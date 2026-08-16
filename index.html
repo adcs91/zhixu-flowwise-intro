@@ -127,13 +127,13 @@
   .svc .name { font-weight: 700; color: var(--ink); margin-bottom: 2px; }
   .svc .desc { font-size: 14px; color: var(--body); }
 
-  /* ===== 交付三步 ===== */
-  .how { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .how-step { padding: 24px 24px 20px 0; }
-  .how-step + .how-step { border-left: 1px solid var(--line); padding-left: 24px; }
+  /* ===== 交付四步 ===== */
+  .how { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .how-step { padding: 24px 18px 20px 0; }
+  .how-step + .how-step { border-left: 1px solid var(--line); padding-left: 18px; }
   .how-step .step-num { font-size: 12px; font-weight: 800; letter-spacing: 1.5px; color: var(--gold-deep); margin-bottom: 8px; }
   .how-step .t { font-weight: 700; color: var(--ink); font-size: 15px; margin-bottom: 6px; }
-  .how-step .d { font-size: 13px; color: var(--body); line-height: 1.65; }
+  .how-step .d { font-size: 12.5px; color: var(--body); line-height: 1.65; }
   .deliverables { margin-top: 22px; font-size: 13.5px; color: var(--ink); }
   .deliverables strong { color: var(--gold-deep); }
 
@@ -315,23 +315,28 @@
   <!-- 03 怎么交付 -->
   <div class="section alt">
     <div class="kicker">03 · 看流程</div>
-    <h2>怎么交付：像招了个"数字员工"</h2>
-    <p class="lead">不写代码、不搞大工程。把 AI 调教成懂你们业务的"员工"，三个环节到位。</p>
+    <h2>怎么交付：数字员工，四步落地</h2>
+    <p class="lead">不是技术外包，是陪你一起把 AI 用起来的落地顾问。先证明价值，再正式上岗——每一步都有验收标准。</p>
     <div class="how">
       <div class="how-step">
         <div class="step-num">STEP 01</div>
-        <div class="t">免费体检</div>
-        <div class="d">用贵公司真实数据跑一遍，找出 3 个最高频、最重复、最值得自动化的环节，附 ROI 测算——合适才做，不合适不收费</div>
+        <div class="t">免费诊断</div>
+        <div class="d">用贵公司真实数据跑一遍，找出 3 个可自动化环节，算清 ROI——不合适不收费</div>
       </div>
       <div class="how-step">
         <div class="step-num">STEP 02</div>
-        <div class="t">上岗培训</div>
-        <div class="d">针对这些环节定制 AI 工作流与校验规则，用真实数据反复验证，跑通了才交付——每一步都能查、出了问题能定位</div>
+        <div class="t">小范围试点</div>
+        <div class="d">先跑 2-3 个真实业务，定好验收指标，跑通才继续——错了成本低，先验证价值</div>
       </div>
       <div class="how-step">
         <div class="step-num">STEP 03</div>
-        <div class="t">护航上岗</div>
-        <div class="d">交付后 30 天远程护航——员工不会用随时问，工作日及时响应；流程自带运行监控，出问题主动告警，不耽误业务</div>
+        <div class="t">定制上岗</div>
+        <div class="d">正式部署 + 校验规则，人工把关、嵌入现有流程，7 天集中培训</div>
+      </div>
+      <div class="how-step">
+        <div class="step-num">STEP 04</div>
+        <div class="t">持续进化</div>
+        <div class="d">按价值分成的长期运营，流程沉淀、经验复用，系统越用越强</div>
       </div>
     </div>
     <p class="deliverables">交付物：<strong>自动化流程图 · 员工操作手册 · 验收报告</strong></p>
@@ -350,11 +355,11 @@
     </table>
     <table class="sub-table">
       <tr><th>合作方式</th><th>适合</th><th>费用</th></tr>
-      <tr><td><strong>单次项目</strong><br>为一个流程做自动化，交付后即用</td><td>有一个明确痛点想先解决</td><td><strong>¥5,000 起</strong><br><span style="font-size:12px;color:#8a97a8;">按省下的成本评估，多数 8,000-15,000</span></td></tr>
-      <tr><td><strong>月度服务</strong><br>持续维护 + 不断新增自动化</td><td>想系统性提升效率</td><td><strong>¥3,000 - ¥8,000/月</strong><br><span style="font-size:12px;color:#8a97a8;">低于半个岗位工资</span></td></tr>
-      <tr><td><strong>定制方案</strong><br>按贵公司具体情况评估</td><td>有特殊需求 / 复杂流程</td><td>先免费评估，再报价</td></tr>
+      <tr><td><strong>免费诊断</strong><br>用真实数据找 3 个可自动化环节，算清 ROI</td><td>还不确定从哪入手</td><td><strong>¥0</strong><br><span style="font-size:12px;color:#8a97a8;">先证明价值，不合适不收费</span></td></tr>
+      <tr><td><strong>数字员工项目</strong><br>为一个关键流程定制数字员工并交付</td><td>有一个明确痛点想先解决</td><td><strong>按价值分成</strong><br><span style="font-size:12px;color:#8a97a8;">对标一个岗位的人力成本，收取其 30% 左右作为项目费</span></td></tr>
+      <tr><td><strong>年度进化服务</strong><br>持续优化 + 不断新增自动化</td><td>想系统性提升效率</td><td><strong>持续分成 15-30%</strong><br><span style="font-size:12px;color:#8a97a8;">按创造价值分成，客户永远省 70%+</span></td></tr>
     </table>
-    <p class="table-note">* 首次合作可提供 1 个小型流程免费试点，验证效果后再谈正式合作。</p>
+    <p class="table-note">* 按效果付费已是行业主流模式（证券时报 2026）：客户买的是持续进化的体系，不是几个写死的流程。</p>
   </div>
 
   <!-- 05 信任 -->
@@ -364,7 +369,7 @@
     <div class="why">
       <div class="why-item">
         <div class="t">真实项目验证</div>
-        <div class="d">用 AI 独自开发并交付了企业级系统（10 万+ 行代码），覆盖真实业务数据与合规要求</div>
+        <div class="d">用 AI 独立开发并交付了企业级系统（10 万+ 行代码、5 万+ 条测试），覆盖真实业务数据与合规要求</div>
       </div>
       <div class="why-item">
         <div class="t">确定性优先</div>
@@ -374,6 +379,11 @@
         <div class="t">数据安全</div>
         <div class="d">企业敏感数据本地处理，不随意上云；交付过程严格保护客户数据</div>
       </div>
+    </div>
+    <div class="takeaway" style="margin-top:26px;">
+      已跑通的真实案例：<strong>申报材料全流程自动化</strong>（收集 → 分类 → 拼接 → 命名 → 分流）——
+      单家交付 <strong>40 分钟</strong>（人工需 2-3 天），处理效率提升 <strong>24-36 倍</strong>，19 类材料自动归类分流。
+      方法论已跑通，可复制到财务、合同、文档等任意重复流程场景。
     </div>
   </div>
 
